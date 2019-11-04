@@ -10,10 +10,15 @@ It's just a hobby. At the beggining, I used the powerfull libvirt tool, but in o
 ## How it Works?
 
 You have the following docs:
+
 Quick Start
+
 Advanced options
+
 Behind the scene
+
 how to customize everything
+
 
 _Sylvain Girod (uubu at gmx dot fr)_
 
