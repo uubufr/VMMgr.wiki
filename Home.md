@@ -2,10 +2,12 @@
 
 ## What is VMMgr?
 
-VMMgr (VM ManaGeR) is a set of scripts and templates used for manage Qemu-kvm Virtual Machines). You can create, delete, start and stop vm using a simple command.
+VMMgr (Virtual Machine ManaGeR) is a set of scripts and templates used for manage Qemu-kvm Virtual Machines). You can create, delete, start and stop vm using a simple command.
 
 ## Why VMMgr?
-It's just a hobby. At the beggining, I used the powerfull libvirt tool, but in order to test latests qemu features, I wanted to simply create new vm with latests qemu features easily. So VMMgr is born. VMMgr was also a mean to learn about how qemu work, how use kvm and VMM optimizations. Now, it's my main tool to manage vm.
+At the beggining, I used the powerfull libvirt tool, but in order to test latests qemu features, I wanted to easily create new vm with latests qemu features. So I start to script create a script. VMMgr was also a mean to learn about how qemu work, how use kvm and VMM optimizations. Now, it's my main tool to manage vm.
+
+Note: this is not intend for production use!
 
 ## How it Works?
 
