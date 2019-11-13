@@ -13,7 +13,7 @@ Note: this is not intend for production use!
 
 You have the following docs:
 
-Quick Start
+[Quick Start](https://github.com/uubufr/VMMgr/wiki/Quick-Start)
 
 Advanced options
 
