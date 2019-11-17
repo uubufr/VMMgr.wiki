@@ -3,9 +3,6 @@ Quick Start
 Download it with:
 git clone https://github.com/uubufr/VMMgr
 
-cp the main config file out of this dir, so you can later download again VMMgr
-cp VMMgr_.conf /usr/local/etc/
-
 Then:
 chmod u+x VMMgr_Launcher
 
