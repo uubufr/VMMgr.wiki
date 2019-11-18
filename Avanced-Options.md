@@ -25,7 +25,9 @@ Virtio_Disk is a bash Array, so start at index 0, you have 3 items: Number of di
 So you can declare disks like this:
 
 > IOTHREADS=4
+
 > DISKPATH="/srv/$NAME"
+
 > Virtio_Disk[0]="1 8G $DISKPATH"      # First Disk will have 8G
 > DISKPATH="share:/DATA1/VM/$NAME/:/DATA2/VM/$NAME:/DATA3/VM/$NAME"
 > Virtio_Disk[1]="4 10G $DISKPATH"      # Next 4 disks, size 10G
