@@ -29,9 +29,13 @@ So you can declare disks like this:
 > DISKPATH="/srv/$NAME"
 
 > Virtio_Disk[0]="1 8G $DISKPATH"      # First Disk will have 8G
+
 > DISKPATH="share:/DATA1/VM/$NAME/:/DATA2/VM/$NAME:/DATA3/VM/$NAME"
+
 > Virtio_Disk[1]="4 10G $DISKPATH"      # Next 4 disks, size 10G
+
 > DISKPATH="order:/DATA4/VM/$NAME/:/DATA5/VM/$NAME:/DATA6/VM/$NAME"
+
 > Virtio_Disk[1]="96 2G $DISKPATH"      # Next 96 Disks, size 2G
 
 **NOTE**: Size of Disk must end with 'G' (gigabyte)
