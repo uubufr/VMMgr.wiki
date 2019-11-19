@@ -19,8 +19,8 @@ order mean while there is enough space on /data/$NAME, disk will be created on /
 order just check volume space minus disk size (for exemple, you want to create a 8G disk, if /data/$NAME have 7G space left, it will not create it, event qemu-img create without preallocation)
 
 Step 3: Add disks
-**Virtio_Disk[0]="1 8G $DISKPATH"**
-Virtio_Disk is a bash Array, so start at index 0, you have 3 items: Number of disks, size of disks (must be in G 'gigabyte'), and the PATH
+**Virtio_Disk[0]="1 8G $DISKPATH" <TPL>**
+Virtio_Disk is a bash Array, so start at index 0, you have 3 items: Number of disks, size of disks (must be in G 'gigabyte'), and the PATH. A last optional item is the disk template (found in DATA/VMMgr_VirtioDisk).
 
 So you can declare disks like this:
 
@@ -32,11 +32,13 @@ So you can declare disks like this:
 
 > DISKPATH="share:/DATA1/VM/$NAME/:/DATA2/VM/$NAME:/DATA3/VM/$NAME"
 
-> Virtio_Disk[1]="4 10G $DISKPATH"      # Next 4 disks, size 10G
+> Virtio_Disk[1]="4 10G $DISKPATH HDCOWW"      # Next 4 disks, size 10G
 
 > DISKPATH="order:/DATA4/VM/$NAME/:/DATA5/VM/$NAME:/DATA6/VM/$NAME"
 
-> Virtio_Disk[1]="96 2G $DISKPATH"      # Next 96 Disks, size 2G
+> Virtio_Disk[1]="96 2G $DISKPATH SSDCOW"      # Next 96 Disks, size 2G
 
 **NOTE**: Size of Disk must end with 'G' (gigabyte)
 All disks are created using the same args for qemu-img. If you want to customize qemu-img command, you'll find it in the function Set_Disks on file **VMMgr_Libs/VMMgr_Disks**
+
+NOTE2: Device template default is best for ssd and globally good performance with qcow2 format, but you can 
