@@ -1,4 +1,4 @@
-## Disk Virtio:
+## Virtio Disks:
 
 Step 1: To create virtio disks, you need to specify at least one iothread:
 **IOTHREADS=1**
