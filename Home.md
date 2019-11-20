@@ -17,7 +17,7 @@ You have the following docs:
 
 Advanced options:
 
-    [VirtioDisks](https://github.com/uubufr/VMMgr/wiki/VirtioDisks)
+[Virtio Disks](https://github.com/uubufr/VMMgr/wiki/VirtioDisks)
 
 Behind the scene
 
