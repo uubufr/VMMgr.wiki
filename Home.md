@@ -15,7 +15,9 @@ You have the following docs:
 
 [Quick Start](https://github.com/uubufr/VMMgr/wiki/Quick-Start)
 
-Advanced options
+Advanced options:
+
+    [VirtioDisks](https://github.com/uubufr/VMMgr/wiki/VirtioDisks)
 
 Behind the scene
 
