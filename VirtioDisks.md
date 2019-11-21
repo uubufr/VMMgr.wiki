@@ -1,7 +1,9 @@
 ## Virtio Disks:
 
 Step 1: To create virtio disks, you need to specify at least one iothread:
+
 **IOTHREADS=1**
+
 When more than 1 thread is specified, devices are balanced over threads. Ex: with 2 iothreads and 4 virtio disk, disk1 on iothread 1, disk2 on iothread 2, disk3 on iothread 1, and disk4 on iothread 2.
 
 Step 2: you need to specify path where you want to create disks
