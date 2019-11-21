@@ -42,7 +42,7 @@ So you can declare disks like this:
 
 Step 4: Customize Template
 
-You can create or change params in **DATA/VMMgr_VirtioDisk**, for each template, you must create on VAR for -drive parameter, and one VAR**_IMG** for qemu-img options. Example:
+You can create or change params in **DATA/VMMgr_VirtioDisk**, for each template, you must create a VAR name for -drive parameter, and a VAR_IMG for qemu-img options. Example:
 
 > MYHDTPL="format=qcow2,if=none,cache=directsync,aio=threads"
 
