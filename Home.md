@@ -17,6 +17,8 @@ You have the following docs:
 
 Advanced options:
 
+[Machine, CPU, SMP, NUMA and Memory](https://github.com/uubufr/VMMgr/wiki/Machine,-CPU,-SMP,-NUMA-and-memory)
+
 [Virtio Disks](https://github.com/uubufr/VMMgr/wiki/VirtioDisks)
 
 Behind the scene
