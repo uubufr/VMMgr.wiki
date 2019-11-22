@@ -2,12 +2,16 @@
 
 ## What is VMMgr?
 
-VMMgr (Virtual Machine ManaGeR) is a set of scripts and templates used for manage Qemu-kvm Virtual Machines). You can create, delete, start and stop vm using a simple command.
+VMMgr (Virtual Machine ManaGeR) is a set of scripts and templates used for manage Qemu-Kvm Virtual Machines). It allow to create and manage VM easily.
 
 ## Why VMMgr?
-At the beggining, I used the powerfull libvirt tool, but in order to test latests qemu features, I wanted to easily create new vm with latests qemu features. So I start to script create a script. VMMgr was also a mean to learn about how qemu work, how use kvm and VMM optimizations. Now, it's my main tool to manage vm.
+I started this script in order to understand how qemu and virtualization work. I finally stop using Livbirt and now it's my everyday tool for my VMs. This script is based on Intel VT (modify for AMD-V will be not difficult), and only tested on Fedora.
 
 Note: this is not intend for production use!
+
+## How to Start?
+Starting with this script require some attention! You will need to customize some path, install some packages, and optionaly change some parameters in your system if you want high performances. Read the page Starting With VMMgr before doing anything.
+
 
 ## How it Works?
 
@@ -20,10 +24,6 @@ Advanced options:
 [Machine, CPU, SMP, NUMA and Memory](https://github.com/uubufr/VMMgr/wiki/Machine,-CPU,-SMP,-NUMA-and-memory)
 
 [Virtio Disks](https://github.com/uubufr/VMMgr/wiki/VirtioDisks)
-
-Behind the scene
-
-how to customize everything
 
 
 _Sylvain Girod (uubu at gmx dot fr)_
