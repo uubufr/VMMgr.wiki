@@ -52,3 +52,14 @@ You can create or change params in **DATA/VMMgr_VirtioDisk**, for each template,
 All disks are created using the same args for qemu-img. If you want to customize qemu-img command, you'll find it in the function Set_Disks on file **VMMgr_Libs/VMMgr_Disks**
 
 **NOTE2**: Device template default is SSDCOW, best for ssd and globally good performance with qcow2 format, but you can change it in function Set_Disks in **VMMgr_Libs/VMMgr_Disks**
+
+
+***
+
+## SCSI Disks
+
+Scsi Disks have is similar except we don't use template (for short, I have hardcoded SSDCOW template). iothread is not used
+
+> DISKPATH="order:/DATA4/VM/$NAME/:/DATA5/VM/$NAME:/DATA6/VM/$NAME"
+
+> Scsi_Disk[0]="8 20G $DISKPATH"
