@@ -58,8 +58,10 @@ All disks are created using the same args for qemu-img. If you want to customize
 
 ## SCSI Disks
 
-Scsi Disks have is similar except we don't use template (for short, I have hardcoded SSDCOW template). iothread is not used
+Scsi Disks is similar except we don't use template (for short, I have hardcoded SSDCOW template). iothreads are not used
 
 > DISKPATH="order:/DATA4/VM/$NAME/:/DATA5/VM/$NAME:/DATA6/VM/$NAME"
 
 > Scsi_Disk[0]="8 20G $DISKPATH"
+
+> Scsi_Disk[1]"2 100G $DISKPATH"
