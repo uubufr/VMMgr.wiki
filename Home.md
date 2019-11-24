@@ -1,4 +1,4 @@
-# Welcome to the VMMgr wiki!
+# VMMgr wiki
 
 ## What is VMMgr?
 
