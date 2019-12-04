@@ -26,6 +26,8 @@ Advanced options:
 [Virtio Disks](https://github.com/uubufr/VMMgr/wiki/VirtioDisks)
 
 
+Create a Template
+
 _Sylvain Girod (uubu at gmx dot fr)_
 
 
