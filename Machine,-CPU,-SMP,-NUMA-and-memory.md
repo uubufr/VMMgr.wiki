@@ -16,13 +16,13 @@ CPU templates are defined in DATA/VMMgr_CPU:
 
 > PORTABLE="kvm64"
 
-> HOST="host,+x2apic,+kvm_pv_eoi,+kvm_pv_unhalt,+kvm_nopiodelay"
+> CPUHOST="host,+x2apic,+kvm_pv_eoi,+kvm_pv_unhalt,+kvm_nopiodelay"
 
-> NESTED="host,+vmx,+x2apic,+kvm_pv_eoi,+kvm_pv_unhalt,+kvm_nopiodelay"
+> CPUNESTED="host,+vmx,+x2apic,+kvm_pv_eoi,+kvm_pv_unhalt,+kvm_nopiodelay"
 
 You can then use a template in vm config:
 
-**CPU=HOST**
+**CPU=CPUHOST**
 
 ## SMP - NUMA
 
