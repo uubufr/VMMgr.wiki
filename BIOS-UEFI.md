@@ -6,7 +6,12 @@ BIOSTYPE can be **BIOS**, **UEFI** or **SECURE**
 
 **UEFI** create an UEFI firmare
 
-**SECURE** create an UEFI firmware with Secure Boot. In order to initialize properly Secure Boot, the first time the VM is launched, the script load UefiShell.iso then reset and launch remote-viewer with spice on vnc depending on what is enabled on the config. At this step simply enter theses commands:
+**SECURE** create an UEFI firmware with Secure Boot.
+
+Depending of your implementation, you need to import keys:
+
+1) load UefiShell.iso then reset your VM
+2) At shell prompt, enter theses commands:
 
 > FS0:
 
