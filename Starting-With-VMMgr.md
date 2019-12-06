@@ -59,14 +59,41 @@ Now, you will have to configure it: the file VMMgr_.conf
 
 If all is ok, you can create your first VM, but not start it!
 
-**VMMgr_Launcher create MY1rstVM Live**
+**VMMgr_Launcher create MY1stVM Live**
 
 At this stage, your VM is declared, and you will find a 
 
 ### 5) Start your VM
 
+Simply start your VM with
+
+**VMMgr_Launcher start MY1stVM**
+
+Check status with:
+
+**VMMgr_Launcher status MY1stVM**
+
+Connect to your VM using:
+**VMMgr_Launcher connect MY1stVM vnc**
+
 ### 6) Stop your VM
+
+Stop your VM using:
+
+**VMMgr_Launcher stop MY1stVM**
+
+in case your VM don't stop, you can force with:
+
+**VMMgr_Launcher kill MY1stVM**
 
 ### 7) Delete your VM
 
+Now delete your VM:
+
+**VMMGR_Launcher delete MY1stVM all**
+
 ### 8) The next step
+
+If all is ok at this step, you can now try to create a vm using stress template: this template create a VM using 4 HD, 2 netdev, spice and vnc in secure mode, uefi secureboot, in a group Test.
+
+This template is made to test if 
