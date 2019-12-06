@@ -1,5 +1,7 @@
 ## BIOS and UEFI
 
+In your VMConfig, **BIOSTYPE **var define what FIRMWARE use:
+
 BIOSTYPE can be **BIOS**, **UEFI** or **SECURE**
 
 **BIOS** is refer to $BIOS var in DATA/VMMgr_Devices
