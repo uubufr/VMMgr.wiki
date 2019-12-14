@@ -2,7 +2,7 @@
 
 You can Export VM data from the Database to file using:
 
-**VMMgr_Launcher db export <myvm>**
+**VMMgr_Launcher db export myvm**
 
 Then reimport using:
 
@@ -15,7 +15,7 @@ Then reimport using:
 
 Each time your db is modified, a copy of the current db is made to:
 
-**$VMMGR_DATA_PATH/DB_BKP/<date>-db.latest.bkp**
+**$VMMGR_DATA_PATH/DB_BKP/date-db.latest.bkp**
 
 this backup is rename withous 'latest' next db change to let have 'latest' a copy of your current db
 
@@ -28,7 +28,7 @@ You can list your backup using:
 
 You can restore a backup using:
 
-**VMMgr_Launcher db restore <backupfile>**
+**VMMgr_Launcher db restore backupfil>**
 
 if you have delete your db you can restore it using:
 
@@ -54,12 +54,12 @@ purge your backups using:
 
 In case you have your vmconfig file, but your vm is not declared in the db (either you have delete it or restored an old backup), you can use:
 
-**VMMgr_Launcher db todb <myvm>.conf**
+**VMMgr_Launcher db todb myvm.conf**
 
 
 At the opposite, you have lost your vmconfig, but your vm is declared into the db:
 
-**VMMgr_Launcher db reconf <myvm>**
+**VMMgr_Launcher db reconf myvm**
 
 This will ask you what template you want to use
 
