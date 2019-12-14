@@ -59,7 +59,7 @@ In case you have your vmconfig file, but your vm is not declared in the db (eith
 
 At the opposite, you have lost your vmconfig, but your vm is declared into the db:
 
-**VMMgr_Launcher db reconfn <myvm>**
+**VMMgr_Launcher db reconf <myvm>**
 
 This will ask you what template you want to use
 
