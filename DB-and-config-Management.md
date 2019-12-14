@@ -28,7 +28,7 @@ You can list your backup using:
 
 You can restore a backup using:
 
-**VMMgr_Launcher db restore backupfil>**
+**VMMgr_Launcher db restore backupfile**
 
 if you have delete your db you can restore it using:
 
