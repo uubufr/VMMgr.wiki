@@ -55,7 +55,7 @@ In order to manage delay between vm starts, you can set STARTWAIT:
 
 **STARTWAIT=yes**
 
-This is a special case, it will try to use systemctl to ensure vm is fully running (max 60s waiting, then go througt error). systemctl must be configured correcty in order a commmand **systemctl -H "myvm-hostname" is-system-running** work correctly
+This is a special case, it will use **systemctl -H "myvm-hostname" is-system-running** to test if VM is fully running before start the next vm. It try max 10 times before stop group start process. You will have to setup sshd server on you VM, and install a ssh key.
 
 # SYSTEMD OPTIONS
 
