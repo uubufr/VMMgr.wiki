@@ -1,5 +1,11 @@
 # Starting With VMMgr
 
+## Some explainations
+
+This script use templates, found in **Templates** folder. When you create a VM, a copy of the choosen template is made in **VM_CONFIGS** folder, named by your vm name. This file is refered as the "_vmconfig_" in this doc. The first time a VM is launched, a qemu config (using writeconfig qemu option) is made in **QEMU_CONFIGS** folder. This is refered as the "_qemuconfig_" in this doc.
+
+**Note**: By default, qemu-config file is used when a vm is started (if it exists)
+
 ## Before doing anything with this script, you must follow theses steps:
 
 ## 1) Installation
@@ -16,30 +22,7 @@ If you have **SELinux** enabled, the qemu policy generally not allow qemu to use
 
 **sudo ./VMMgr_Launcher install**
 
-to install the script on your system. This will install the following files and dir:
-
-**/usr/local/bin/VMMgr_Launcher**     The main program
-
-**/usr/local/lib/**                    All file from VMMgr_Libs
-
-**/var/lib/VMMGR/**                    All remain files and folders will be placed in this dir
-
-**/etc/systemd/system/VMMgr_.target**
-
-**/etc/systemd/system/VMMgr_.target.wants** default systemd target unit used later for start/stop your VMs
-
-**/etc/VMMGR/VMMgr._conf**          Main config file
-
-**/run/VMMGR/**            used for qemu pid files
-
-At uninstall:
-
-**sudo VMMgr_Launcher uninstall**
-
-All files will be removed, except:
-
-**/etc/systemd/system** units and targets files are never deleted
-**/var/lib/VMMGR/** the Database, DB backups, templates VM configs and Qemu configs are never deleted
+to install the script on your system. You will find details about what is installed here: install-uninstall 
 
 ## 2) Check Requirements
 
@@ -47,21 +30,23 @@ Once you are ready, you can try to check requirement:
 
 **VMMgr_Launcher check_system**
 
-The script will inform you what is missing in your system in order you can use it
+The script will inform you what is missing in your system in order you can start using it.
 
 ### 3) Configure
 
-Now, you will have to configure it: the file VMMgr_.conf
+Now, you will have to configure it: the file VMMgr_.conf is the main config file. You must ensure the following variable are set correctly:
 
+> VMMGR_ISO_PATH=$VMMGR_PATH/ISO
 
+this VAR should be changed depending where are your ISO files
 
 ### 4) Create your first VM
 
-If all is ok, you can create your first VM, but not start it!
+If all is ok, you can create your first VM, but not start it! For this first VM, we will create a vm for a live system, no disks, and no iso (qemu will download it at run time)
 
 **VMMgr_Launcher create MY1stVM Live**
 
-At this stage, your VM is declared, and you will find a 
+Now, your VM is declared, and you will find a vmconfig in VM_CONFIGS
 
 ### 5) Start your VM
 
@@ -74,6 +59,7 @@ Check status with:
 **VMMgr_Launcher status MY1stVM**
 
 Connect to your VM using:
+
 **VMMgr_Launcher connect MY1stVM vnc**
 
 ### 6) Stop your VM
