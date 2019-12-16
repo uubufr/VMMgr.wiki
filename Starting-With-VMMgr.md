@@ -16,7 +16,7 @@ By default, you can simply clone the project, and use it in place:
 
 then
 
-**cd VMMgr**
+**cd VMMgr &&  chmod u+x VMMgr_Launcher**
 
 If you have **SELinux** enabled, the qemu policy generally not allow qemu to use your home directory, you must use another specific dir for the script. You can also use:
 
