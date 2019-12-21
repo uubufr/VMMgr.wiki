@@ -12,7 +12,9 @@ I started this script in order to understand how qemu and virtualization work. I
 **Note**: this is not intend for production use!
 
 ## How to Start?
-Starting with this script require some attention! You will need to customize some path, install some packages, and optionaly change some parameters in your system. Read the wiki  Starting With VMMgr before doing anything.
+Starting with this script require some attention! You will need to customize some path, install some packages, and optionaly change some parameters in your system. 
+
+Read the wiki [Starting With VMMgr](https://github.com/uubufr/VMMgr/wiki/1.-Starting-With-VMMgr) before doing anything!
 
 _Sylvain Girod (uubu at gmx dot fr)_
 
