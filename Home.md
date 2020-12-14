@@ -16,6 +16,6 @@ Starting with this script require some attention! You will need to customize som
 
 Read the wiki [Starting With VMMgr](https://github.com/uubufr/VMMgr/wiki/1.-Starting-With-VMMgr) before doing anything!
 
-_Sylvain Girod (uubu at gmx dot fr)_
+_Sylvain Girod (sylvain at sylvain-girod dot fr)_
 
 
